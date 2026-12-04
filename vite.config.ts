@@ -72,7 +72,6 @@ export default defineConfig({
       '@': path.resolve(rootDir, './src'),
     },
   },
-  base: '/Portfolio/',
   build: {
     target: 'es2022',
     modulePreload: {
