@@ -93,7 +93,7 @@ export function About() {
           <div className="mx-auto aspect-[2/3] w-full max-w-md overflow-hidden lg:max-w-lg">
             <ResponsiveImage
               image={profile.photo}
-              alt={profile.name}
+              alt={`${profile.name}, ${profile.role} in ${profile.location}`}
               sizes="(max-width: 1023px) 28rem, 32rem"
               frameClassName="block size-full"
               className="zoom-out-image size-full scale-125 object-cover object-center grayscale transition-[filter] duration-700 hover:grayscale-0"

@@ -135,7 +135,7 @@ export function Hero() {
         <div className="relative overflow-hidden lg:col-span-6">
             <ResponsiveImage
               image={profile.heroPhoto}
-              alt={profile.name}
+              alt={`${profile.name}, ${profile.role} in ${profile.location}`}
               sizes="(max-width: 1023px) 100vw, 50vw"
               priority
               frameClassName="block h-full w-full"
